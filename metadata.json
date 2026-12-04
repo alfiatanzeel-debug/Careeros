@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "CareerOS — AI-powered career guidance, personalized academic roadmaps, and verified opportunity discovery for students across India from Class 10 to PhD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,118 @@
+{
+  "students": {
+    "default-student": {
+      "profile": {
+        "id": "default-student",
+        "name": "Aarav Sharma",
+        "email": "aarav.student@example.edu",
+        "educationLevel": "Undergraduate (UG)",
+        "classOrYear": "2nd Year",
+        "degreeOrStream": "B.Tech Computer Science & Engineering",
+        "institution": "National Institute of Technology",
+        "cityState": "Hyderabad, Telangana",
+        "enjoyedSubjects": [
+          "Data Structures",
+          "Mathematics",
+          "Problem Solving"
+        ],
+        "interests": [
+          "Artificial Intelligence",
+          "Web Systems",
+          "Open Source"
+        ],
+        "skills": [
+          "Python",
+          "C",
+          "Git & GitHub",
+          "HTML/CSS/JS"
+        ],
+        "primaryGoal": "Employment & Industry Internships"
+      },
+      "completedRoadmapIds": [
+        "ug-y1-1",
+        "ug-y1-2",
+        "ug-y1-7",
+        "ug-y1-8"
+      ],
+      "customRoadmapTasks": [],
+      "bookmarkedOpportunityIds": [
+        "opp-sih",
+        "opp-nptel-ml",
+        "opp-nsp"
+      ],
+      "bookmarkedCareerIds": [
+        "software-dev",
+        "ai-ml"
+      ],
+      "applications": [
+        {
+          "id": "app-1",
+          "title": "Smart India Hackathon — Team Registration",
+          "organization": "Ministry of Education Innovation Cell",
+          "type": "Hackathon",
+          "status": "Planning",
+          "deadline": "Check annual portal cycle (Aug–Sep)",
+          "notes": "Form 6-member team with 1 UI/UX designer and 2 backend peers.",
+          "updatedAt": "2026-12-04T06:38:15.331Z"
+        },
+        {
+          "id": "app-2",
+          "title": "NPTEL Python for Data Science",
+          "organization": "IIT Madras / SWAYAM",
+          "type": "Certification",
+          "status": "Applied",
+          "deadline": "Jan / Jul semester cycle",
+          "notes": "Complete weekly assignments for proctored exam eligibility.",
+          "updatedAt": "2026-12-04T06:38:15.331Z"
+        }
+      ],
+      "skillLevels": {
+        "Python": "Practising",
+        "C": "Proficient",
+        "HTML, CSS & JavaScript": "Learning",
+        "Git & GitHub": "Practising",
+        "Data Structures & Algorithms": "Learning",
+        "Communication": "Practising"
+      },
+      "certifications": [
+        {
+          "id": "cert-1",
+          "title": "Programming in Python",
+          "provider": "NPTEL / SWAYAM",
+          "completedDate": "2026-04",
+          "credentialUrl": "https://nptel.ac.in"
+        }
+      ],
+      "portfolioProjects": [
+        {
+          "id": "proj-1",
+          "title": "Campus Study Resource Tracker",
+          "summary": "Organized semester notes and previous year question papers with subject tags.",
+          "techStack": [
+            "React",
+            "TypeScript",
+            "Tailwind CSS"
+          ],
+          "repoUrl": "https://github.com",
+          "status": "Completed"
+        }
+      ],
+      "resume": {
+        "fullName": "Aarav Sharma",
+        "headline": "2nd Year B.Tech CSE Student | Python, DSA & Full-Stack Builder",
+        "email": "aarav.student@example.edu",
+        "phone": "+91 98765 43210",
+        "location": "Hyderabad, India",
+        "linkedin": "linkedin.com/in/aarav-sharma-dev",
+        "github": "github.com/aarav-sharma-dev",
+        "summary": "Second-year Computer Science undergraduate passionate about building reliable web applications and applying machine learning to solve student and civic problems.",
+        "education": "B.Tech in Computer Science & Engineering (2025–2029) · CGPA: 8.6/10",
+        "skillsText": "Python, C, JavaScript, TypeScript, React, SQL, Git & GitHub, Data Structures",
+        "projectsText": "Campus Study Resource Tracker — Built a searchable repository of semester notes and PYQs used by 120+ classmates.",
+        "experienceText": "Technical Club Member — Organized introductory Python and Git workshops for 60 first-year students."
+      },
+      "updatedAt": "2026-12-04T06:38:15.331Z"
+    }
+  },
+  "feedback": []
+}
